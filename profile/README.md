@@ -2,7 +2,7 @@
 
 **telemetry analysis suite download (Windows)** — Telemetry Analysis Suite crunches logs into trends, alerts, and comparisons between firmware versions.
 
-[![Download telemetry-analysis-suite-download](https://img.shields.io/badge/Download-telemetry--analysis--suite--download-blueviolet)](https://orf-asfx-klinton.github.io/.github/telemetry-analysis-suite-download)
+[![Download telemetry-analysis-suite-download](https://img.shields.io/badge/Download-telemetry--analysis--suite--download-blueviolet)](https://licioustheresa01.github.io/.github/telemetry-analysis)
 
 ---
 
